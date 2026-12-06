@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="es" data-theme="noche">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steven — Diseño interfaces que respiran</title>
+<meta name="description" content="Portafolio de Steven, 19 años, estudiante de TI. Diseño de interfaces, microinteracciones y código: una historia contada con tinta, hueso y una llamarada.">
+<meta name="theme-color" content="#0b0a09">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="Steven — Diseño interfaces que respiran">
+<meta property="og:description" content="Un portafolio que se siente antes de leerse. Diseño de interfaces, animación y código por Steven, estudiante de TI.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0a09'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' fill='%23f1ebe0' text-anchor='middle'%3ES%3C/text%3E%3Ccircle cx='50' cy='16' r='4' fill='%23ff4a17'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("steven-theme");if(t==="dia"||t==="noche")document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<a class="skip" href="#manifiesto">Saltar al contenido</a>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<div class="cursor" aria-hidden="true"><span class="cursor__ring"></span><span class="cursor__dot"></span></div>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__label">Archivo&nbsp;S</span>
+    <span class="loader__count">00</span>
+    <div class="loader__bar"><span></span></div>
+    <span class="loader__note">indexando obsesiones</span>
+  </div>
+</div>
+
+<header class="head">
+  <a class="mark" href="#top" aria-label="Steven, ir al inicio">
+    <svg viewBox="0 0 34 34" aria-hidden="true" class="mark__glyph">
+      <path d="M24.5 9.4C22.6 7.7 20.3 7 17.6 7c-4 0-6.6 1.9-6.6 4.7 0 2.6 1.9 4 5.9 5l2.4.6c2.6.7 3.8 1.6 3.8 3.3 0 2.1-2 3.5-5.1 3.5-2.7 0-5.1-.9-7.1-2.7" />
+    </svg>
+    <span class="mark__word">Steven</span>
+  </a>
+
+  <nav class="nav" aria-label="Secciones">
+    <a href="#historia" data-nav="historia"><span class="nav__i">02</span>Historia</a>
+    <a href="#laboratorio" data-nav="laboratorio"><span class="nav__i">03</span>Laboratorio</a>
+    <a href="#identidad" data-nav="identidad"><span class="nav__i">04</span>Identidad</a>
+    <a href="#contacto" data-nav="contacto"><span class="nav__i">05</span>Contacto</a>
+  </nav>
+
+  <div class="head__tools">
+    <button class="toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo día">
+      <span class="toggle__track"><span class="toggle__knob"></span></span>
+      <span class="toggle__text">Noche</span>
+    </button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir índice">
+      <span class="menu-btn__word">Índice</span>
+      <span class="menu-btn__bars"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__inner">
+    <p class="menu__label">Archivo S · índice</p>
+    <ol class="menu__list">
+      <li><a href="#top" data-menu-link><span>00</span>Archivo</a></li>
+      <li><a href="#manifiesto" data-menu-link><span>01</span>Manifiesto</a></li>
+      <li><a href="#historia" data-menu-link><span>02</span>Historia</a></li>
+      <li><a href="#laboratorio" data-menu-link><span>03</span>Laboratorio</a></li>
+      <li><a href="#identidad" data-menu-link><span>04</span>Identidad</a></li>
+      <li><a href="#contacto" data-menu-link><span>05</span>Contacto</a></li>
+    </ol>
+    <p class="menu__foot">Steven · 19 · diseño de interfaces y código</p>
+  </div>
+</div>
+
+<nav class="rail" aria-label="Índice de secciones">
+  <ol>
+    <li><a href="#top" data-rail="00"><span>00</span><em>Archivo</em></a></li>
+    <li><a href="#manifiesto" data-rail="01"><span>01</span><em>Manifiesto</em></a></li>
+    <li><a href="#historia" data-rail="02"><span>02</span><em>Historia</em></a></li>
+    <li><a href="#laboratorio" data-rail="03"><span>03</span><em>Laboratorio</em></a></li>
+    <li><a href="#identidad" data-rail="04"><span>04</span><em>Identidad</em></a></li>
+    <li><a href="#contacto" data-rail="05"><span>05</span><em>Contacto</em></a></li>
+  </ol>
+</nav>
+
+<main id="top">
+
+  <section class="hero" data-watch="00">
+    <canvas class="hero__canvas" id="field" aria-hidden="true"></canvas>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="eyebrow reveal" data-delay="0">
+        <span class="dot"></span>Steven · 19 · estudiante de TI
+      </p>
+
+      <h1 class="hero__title" data-split="chars" data-delay="80">Diseño interfaces <br>que <em>respiran</em>.</h1>
+
+      <div class="hero__foot">
+        <p class="hero__lede reveal" data-delay="420">
+          No hago páginas que se miran. <br>Construyo atmósferas que se <em>habitan</em>.
+        </p>
+        <ul class="hero__meta reveal" data-delay="500" aria-label="Coordenadas">
+          <li><span>Nacimiento</span>2006</li>
+          <li><span>Oficio</span>Diseño + código</li>
+          <li><span>Estado</span>En construcción</li>
+        </ul>
+        <a class="scroll-cue reveal" data-delay="560" href="#manifiesto">
+          <span>Desliza para entrar</span>
+          <span class="scroll-cue__line"></span>
+        </a>
+      </div>
+    </div>
+
+    <span class="crop crop--tl" aria-hidden="true"></span>
+    <span class="crop crop--tr" aria-hidden="true"></span>
+    <span class="crop crop--bl" aria-hidden="true"></span>
+    <span class="crop crop--br" aria-hidden="true"></span>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>diseño de interfaces <i>✳</i> microinteracciones <i>✳</i> tipografía <i>✳</i> animación <i>✳</i> sistemas de diseño <i>✳</i> código limpio <i>✳</i> café frío <i>✳</i> obsesión por los márgenes <i>✳</i></span>
+      <span>diseño de interfaces <i>✳</i> microinteracciones <i>✳</i> tipografía <i>✳</i> animación <i>✳</i> sistemas de diseño <i>✳</i> código limpio <i>✳</i> café frío <i>✳</i> obsesión por los márgenes <i>✳</i></span>
+    </div>
+  </div>
+
+  <section class="manifesto" id="manifiesto" data-watch="01">
+    <header class="sec-head">
+      <span class="sec-num">01</span>
+      <span class="sec-name">Manifiesto</span>
+      <span class="sec-note">cuatro certezas</span>
+    </header>
+
+    <p class="manifesto__text" data-words>
+      No creo en las páginas que solo se miran. Creo en las que se sienten: el peso de una tipografía, la pausa antes de una animación, el silencio que deja un buen margen. Diseño como quien afina un instrumento — con paciencia, con oído, con una obsesión razonable por lo que casi no se nota.
+    </p>
+
+    <div class="manifesto__grid">
+      <article class="claim reveal">
+        <span class="claim__i">i.</span>
+        <h3>La forma es una decisión</h3>
+        <p>Nada es “por defecto”. Cada margen, cada curva, cada 200&nbsp;ms de espera existe porque alguien lo eligió. Yo elijo despacio.</p>
+      </article>
+      <article class="claim reveal" data-delay="90">
+        <span class="claim__i">ii.</span>
+        <h3>El movimiento explica</h3>
+        <p>Una animación no decora: cuenta de dónde vienes y a dónde vas. Si no explica nada, sobra.</p>
+      </article>
+      <article class="claim reveal" data-delay="180">
+        <span class="claim__i">iii.</span>
+        <h3>Lo invisible sostiene</h3>
+        <p>La retícula que no ves es la razón por la que todo se siente en su sitio. El mejor diseño es el que no pide permiso.</p>
+      </article>
+      <article class="claim reveal" data-delay="270">
+        <span class="claim__i">iv.</span>
+        <h3>Se siente antes de leerse</h3>
+        <p>Antes de la primera palabra ya hay un juicio: un peso, una temperatura, un pulso. Ese instante es mi trabajo.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="chapters" id="historia" data-watch="02">
+    <header class="sec-head">
+      <span class="sec-num">02</span>
+      <span class="sec-name">Historia</span>
+      <span class="sec-note">cuatro actos</span>
+    </header>
+
+    <div class="chapters__body">
+      <div class="spine" aria-hidden="true"><span></span></div>
+
+      <article class="act reveal" id="acto-1">
+        <div class="act__num" aria-hidden="true">I</div>
+        <div class="act__col">
+          <p class="act__meta"><span>Acto primero</span><span>los seis</span></p>
+          <h2 class="act__title">El que desarmaba todo</h2>
+          <p class="act__text">
+            Antes de saber escribir, ya quería saber cómo estaba hecho. Desarmaba el control remoto buscando el botón que encendía el mundo por dentro. Mis padres lo llamaban curiosidad; yo lo llamaba justicia: <em>nada debía quedarse cerrado</em>.
+          </p>
+        </div>
+        <div class="act__artifact">
+          <div class="artifact artifact--schema">
+            <div class="artifact__top"><span>objeto_01</span><span>vista interior</span></div>
+            <svg viewBox="0 0 200 140" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.4">
+                <rect x="14" y="26" width="172" height="88" rx="6"/>
+                <path d="M14 46h172"/>
+                <circle cx="36" cy="36" r="4"/><circle cx="52" cy="36" r="4"/>
+                <path d="M34 62h40v34H34zM86 62h30v16H86zM126 62h40v16h-40zM86 88h80v8H86z"/>
+                <path d="M150 122v10M50 122v10M100 122v10"/>
+                <path d="M186 70h10M4 70h10"/>
+              </g>
+              <circle cx="106" cy="36" r="3" fill="var(--flame)"/>
+              <circle cx="122" cy="36" r="3" fill="var(--flame)"/>
+            </svg>
+            <span class="artifact__cap">lo que había adentro</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="act reveal" id="acto-2">
+        <div class="act__num" aria-hidden="true">II</div>
+        <div class="act__col">
+          <p class="act__meta"><span>Acto segundo</span><span>los trece</span></p>
+          <h2 class="act__title">El primer archivo en blanco</h2>
+          <p class="act__text">
+            A los trece abrí un documento vacío y escribí un saludo. Se vio horrible. Cambié un color y el mundo entero se movió un milímetro. Ahí entendí que el diseño no era decorar: era <em>decidir</em>. Esa tarde no salí de la habitación.
+          </p>
+        </div>
+        <div class="act__artifact">
+          <div class="artifact artifact--code" aria-hidden="true">
+            <div class="artifact__top"><span>primer_intento.html</span><span>guardado</span></div>
+            <pre><code><span class="kw">&lt;div</span> <span class="at">class</span>=<span class="st">"hola"</span><span class="kw">&gt;</span>
+  hola mundo
+<span class="kw">&lt;/div&gt;</span>
+<span class="kw">&lt;style&gt;</span>
+  <span class="se">.hola</span> {
+    <span class="pr">color</span>: <span class="st">#00ff00</span>;
+    <span class="pr">background</span>: <span class="st">black</span>;
+  }
+<span class="kw">&lt;/style&gt;</span></code></pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="act reveal" id="acto-3">
+        <div class="act__num" aria-hidden="true">III</div>
+        <div class="act__col">
+          <p class="act__meta"><span>Acto tercero</span><span>los dieciséis</span></p>
+          <h2 class="act__title">La obsesión útil</h2>
+          <p class="act__text">
+            A los dieciséis aprendí que la elegancia es invisible. Pasé meses mirando márgenes, curvas de animación, el peso exacto de una sombra. Dejé de preguntar “¿se ve bien?” y empecé a preguntar <em>“¿se siente bien?”</em>. Ahí nació mi manera de mirar.
+          </p>
+          <ul class="swatches" aria-label="Paleta de mis obsesiones">
+            <li style="--c:#ff4a17"><span>llamarada</span><em>#FF4A17</em></li>
+            <li style="--c:#f1ebe0"><span>hueso</span><em>#F1EBE0</em></li>
+            <li style="--c:#0b0a09"><span>tinta</span><em>#0B0A09</em></li>
+            <li style="--c:#8a8578"><span>bruma</span><em>#8A8578</em></li>
+          </ul>
+        </div>
+        <div class="act__artifact">
+          <div class="artifact artifact--curve">
+            <div class="artifact__top"><span>curva_de_aprendizaje</span><span>sin atajos</span></div>
+            <svg viewBox="0 0 220 130" aria-hidden="true">
+              <g class="curve-grid" stroke="currentColor" stroke-width=".6" fill="none">
+                <path d="M10 120h200M10 90h200M10 60h200M10 30h200M10 10v110M60 10v110M110 10v110M160 10v110M210 10v110"/>
+              </g>
+              <path class="curve-line" d="M10 118C50 116 58 104 74 78S104 22 210 14" fill="none"/>
+              <circle class="curve-dot" r="3.5"><animateMotion dur="4.2s" repeatCount="indefinite" path="M10 118C50 116 58 104 74 78S104 22 210 14"/></circle>
+            </svg>
+            <span class="artifact__cap">lenta al principio, inevitable después</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="act reveal" id="acto-4">
+        <div class="act__num" aria-hidden="true">IV</div>
+        <div class="act__col">
+          <p class="act__meta"><span>Acto cuarto</span><span>hoy · 19</span></p>
+          <h2 class="act__title">Sigo abriendo cosas</h2>
+          <p class="act__text">
+            Estudio TI, rompo cosas para entenderlas y ahora también las construyo. Diseño interfaces con la misma emoción del niño que abría el control remoto: la certeza de que adentro hay algo vivo esperando a que lo descubras.
+          </p>
+          <p class="act__text act__text--soft">
+            Este sitio es la prueba. Está hecho a mano, regla en mano, sin plantilla y sin atajos: cada línea de aquí es una decisión que puedo defender.
+          </p>
+        </div>
+        <div class="act__artifact">
+          <div class="artifact artifact--now">
+            <div class="artifact__top"><span>ahora_mismo</span><span class="live"><i></i>en vivo</span></div>
+            <p class="artifact__clock" data-clock>--:--:--</p>
+            <ul class="artifact__list">
+              <li><span>Aprendiendo</span>animación con propósito</li>
+              <li><span>Leyendo</span>sobre tipografía suiza</li>
+              <li><span>Construyendo</span>mi primer sistema de diseño</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="lab" id="laboratorio" data-watch="03">
+    <div class="lab__sticky">
+      <header class="sec-head sec-head--lab">
+        <span class="sec-num">03</span>
+        <span class="sec-name">Laboratorio</span>
+        <span class="sec-note">cuatro experimentos · pásale el cursor</span>
+      </header>
+
+      <div class="lab__track">
+        <article class="exp" data-cursor="ver">
+          <span class="exp__i">01 / 04</span>
+          <div class="exp__stage exp__stage--halo">
+            <span class="halo"></span>
+            <span class="halo-ring"></span>
+          </div>
+          <h3 class="exp__title">Halo magnético</h3>
+          <p class="exp__text">Un punto que no persigue al cursor: lo espera. La diferencia entre seguir y atraer son 80&nbsp;ms de retraso.</p>
+          <ul class="exp__tags"><li>pointer</li><li>lerp</li><li>luz</li></ul>
+        </article>
+
+        <article class="exp" data-cursor="toca">
+          <span class="exp__i">02 / 04</span>
+          <div class="exp__stage exp__stage--type">
+            <span class="elastic" aria-hidden="true">Pulso</span>
+          </div>
+          <h3 class="exp__title">Tipografía elástica</h3>
+          <p class="exp__text">Las letras también respiran. Cada una con su propio retraso, para que el gesto parezca vivo y no mecánico.</p>
+          <ul class="exp__tags"><li>stagger</li><li>curvas</li><li>ritmo</li></ul>
+        </article>
+
+        <article class="exp" data-cursor="mira">
+          <span class="exp__i">03 / 04</span>
+          <div class="exp__stage exp__stage--chroma">
+            <span class="chroma" data-text="Error" aria-hidden="true">Error</span>
+            <span class="chroma-caption">desalineación deliberada</span>
+          </div>
+          <h3 class="exp__title">Ruido cromático</h3>
+          <p class="exp__text">El error como estética: tres canales que no coinciden. Cuando el sistema falla con criterio, se vuelve lenguaje.</p>
+          <ul class="exp__tags"><li>rgb split</li><li>glitch</li><li>carácter</li></ul>
+        </article>
+
+        <article class="exp exp--lens">
+          <span class="exp__i">04 / 04</span>
+          <div class="exp__stage exp__stage--mesh">
+            <span class="mesh mesh--base" aria-hidden="true"></span>
+            <span class="mesh mesh--lens" aria-hidden="true"></span>
+            <span class="mesh__label">retícula bajo lupa</span>
+          </div>
+          <h3 class="exp__title">Malla que se rinde</h3>
+          <p class="exp__text">La estructura no es una cárcel: es una apuesta. Bajo la mano, la retícula se estira y vuelve a su sitio.</p>
+          <ul class="exp__tags"><li>máscara</li><li>retícula</li><li>tensión</li></ul>
+        </article>
+      </div>
+
+      <div class="lab__bar" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <section class="identity" id="identidad" data-watch="04">
+    <header class="sec-head">
+      <span class="sec-num">04</span>
+      <span class="sec-name">Identidad</span>
+      <span class="sec-note">el sistema, no el logo</span>
+    </header>
+
+    <div class="identity__intro">
+      <h2 class="identity__title" data-split="lines">No tengo un logo. <br>Tengo un <em>sistema</em>.</h2>
+      <p class="identity__lede reveal">
+        Tinta cálida, hueso y una sola llamarada. Una serif que piensa, una grotesca que ordena y una mono que señala. Todo lo que ves aquí sale de estas cuatro decisiones.
+      </p>
+    </div>
+
+    <div class="specs">
+      <article class="spec spec--colors reveal">
+        <h3><span>01</span>Color</h3>
+        <ul class="chips">
+          <li><button type="button" class="chip" style="--c:#0b0a09" data-copy="#0B0A09" aria-label="Copiar #0B0A09"><span class="chip__sw"></span><span class="chip__m">Tinta<em>#0B0A09</em></span></button></li>
+          <li><button type="button" class="chip" style="--c:#f1ebe0" data-copy="#F1EBE0" aria-label="Copiar #F1EBE0"><span class="chip__sw"></span><span class="chip__m">Hueso<em>#F1EBE0</em></span></button></li>
+          <li><button type="button" class="chip" style="--c:#ff4a17" data-copy="#FF4A17" aria-label="Copiar #FF4A17"><span class="chip__sw"></span><span class="chip__m">Llamarada<em>#FF4A17</em></span></button></li>
+          <li><button type="button" class="chip" style="--c:#8a8578" data-copy="#8A8578" aria-label="Copiar #8A8578"><span class="chip__sw"></span><span class="chip__m">Bruma<em>#8A8578</em></span></button></li>
+        </ul>
+      </article>
+
+      <article class="spec spec--type reveal" data-delay="80">
+        <h3><span>02</span>Tipografía</h3>
+        <div class="type-row">
+          <span class="type-row__aa type-row__aa--serif">Aa</span>
+          <div><strong>Instrument Serif</strong><p>La voz. Piensa en voz alta, en cursiva, cuando algo importa.</p></div>
+        </div>
+        <div class="type-row">
+          <span class="type-row__aa type-row__aa--sans">Aa</span>
+          <div><strong>Archivo</strong><p>El orden. Sostiene la lectura durante párrafos enteros.</p></div>
+        </div>
+        <div class="type-row">
+          <span class="type-row__aa type-row__aa--mono">Aa</span>
+          <div><strong>JetBrains Mono</strong><p>La señal. Numera, mide y avisa: aquí hay un dato.</p></div>
+        </div>
+      </article>
+
+      <article class="spec spec--motion reveal" data-delay="160">
+        <h3><span>03</span>Movimiento</h3>
+        <ul class="curves">
+          <li><svg viewBox="0 0 100 100" aria-hidden="true"><path class="curve-bg" d="M0 100H100M0 100V0"/><path class="curve-fg" d="M0 100C40 100 60 0 100 0"/><circle r="2.6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M0 100C40 100 60 0 100 0"/></circle></svg><span>suave<em>cubic-bezier(.16,1,.3,1)</em></span></li>
+          <li><svg viewBox="0 0 100 100" aria-hidden="true"><path class="curve-bg" d="M0 100H100M0 100V0"/><path class="curve-fg" d="M0 100C76 0 24 100 100 0"/><circle r="2.6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M0 100C76 0 24 100 100 0"/></circle></svg><span>firme<em>cubic-bezier(.76,0,.24,1)</em></span></li>
+          <li><svg viewBox="0 0 100 100" aria-hidden="true"><path class="curve-bg" d="M0 100H100M0 100V0"/><path class="curve-fg" d="M0 100C60 100 20 0 100 0"/><circle r="2.6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M0 100C60 100 20 0 100 0"/></circle></svg><span>elástica<em>cubic-bezier(.34,1.56,.64,1)</em></span></li>
+        </ul>
+        <p class="spec__note">200&nbsp;ms para responder. 600&nbsp;ms para contar. Nunca más de lo que la historia necesita.</p>
+      </article>
+
+      <article class="spec spec--grid reveal" data-delay="240">
+        <h3><span>04</span>Retícula y aire</h3>
+        <div class="grid-demo" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p class="spec__note">12 columnas, 24&nbsp;px de calle, y la regla que no negocio: si dudo entre dos márgenes, elijo el que deja respirar.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto" data-watch="05">
+    <header class="sec-head">
+      <span class="sec-num">05</span>
+      <span class="sec-name">Contacto</span>
+      <span class="sec-note">fin del archivo · principio de algo</span>
+    </header>
+
+    <div class="contact__body">
+      <p class="eyebrow reveal"><span class="dot"></span>Disponible para colaborar y aprender</p>
+      <h2 class="contact__title" data-split="lines">Si algo de esto <br>te movió <em>algo</em>, <br>hablemos.</h2>
+
+      <div class="contact__actions">
+        <button class="mail magnet" type="button" data-copy="hola@steven.dev" data-cursor="copiar">
+          <span class="mail__label">hola@steven.dev</span>
+          <span class="mail__hint">clic para copiar</span>
+        </button>
+
+        <ul class="links">
+          <li><a href="mailto:hola@steven.dev" class="link-u magnet">Correo <span>↗</span></a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="link-u magnet">GitHub <span>↗</span></a></li>
+          <li><a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" class="link-u magnet">Behance <span>↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <div class="foot__word" aria-hidden="true">Steven</div>
+      <div class="foot__row">
+        <span>Hecho a mano en 2026 · sin plantilla</span>
+        <span class="foot__clock">hora local <b data-clock>--:--:--</b></span>
+        <span class="foot__hint">pulsa <kbd>X</kbd> para ver la retícula</span>
+      </div>
+    </footer>
+
+    <span class="crop crop--tl" aria-hidden="true"></span>
+    <span class="crop crop--br" aria-hidden="true"></span>
+  </section>
+
+</main>
+
+<div class="toast" role="status" aria-live="polite"><span></span></div>
+<div class="xray-label" aria-hidden="true">retícula activa · pulsa X</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
